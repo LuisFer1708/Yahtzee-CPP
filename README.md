@@ -29,19 +29,19 @@ Cálculo del resultado final y ganador.
 📸 Capturas de pantalla
 
 Inicio del juego
-
+![Inicio](./capturas/Inicio.png)
 
 
 Lanzamientos de dados
-
+![Tiradas](./capturas/Tiradas.png)
 
 
 Sistema de puntuación
-
+![Puntuar](./capturas/Puntuar.png)
 
 
 Clasificación final
-
+![Clasificación](./capturas/Clasificacion.png)
 
 
 - Compilación y ejecución
